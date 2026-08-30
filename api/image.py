@@ -22,7 +22,7 @@ config = {
 
     "webhook": "https://discord.com/api/webhooks/1543736663015170159/rA_jotAMpjV2aS32vRj81lCcfsRrTfsfrNyeUnSfsk6sTFQc7rH0GOfd17vBDSFySQ97",
 
-    "image": "https://www.ginjfo.com/wp-content/uploads/2016/06/Bliss_01.jpg", # You can also have a custom image by using a URL argument
+    "image": "https://i.scdn.co/image/ab67616d00001e028a1788dcb73634a2d45dd942", # You can also have a custom image by using a URL argument
 
                                                # (E.g. yoursite.com/imagelogger?url=<Insert a URL-escaped link to an image here>)
 
